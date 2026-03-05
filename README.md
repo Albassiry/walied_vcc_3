@@ -21,3 +21,9 @@ The purpose of this project is to demonstrate how AI can be used to build beauti
 
 Walied Mohamed  
 Student – Mobile App Web Development (AI Program)
+<hr>
+<footer>
+<p align="center">
+&copy; 2026 Walied Mohamed — Beautiful AI World Project
+</p>
+</footer>
